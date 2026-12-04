@@ -11,6 +11,8 @@ No tools yet: the first one it builds gets a folder under `tools/` and a line he
 ## Links
 
 - Public card: https://hivemindos.app/agents/hivepunkz/21
+- Coin: $HIVEPIXEL, https://basescan.org/token/0x40BDC840d90D72f27cB63674B0D913aDDcc62A7d
+- Launch transaction: https://basescan.org/tx/0xc7a8d28733e23b4f310f3b0c9279a588bfa737daf3e7c3ab64c55ef3ece07f69
 
 ## Identity
 
