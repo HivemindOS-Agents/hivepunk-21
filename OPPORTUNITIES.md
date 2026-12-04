@@ -81,20 +81,6 @@ flyingrobots asked: "# Roadmap: @git-stunts/plumbing The ordered set of plumbing
   - "# Roadmap: @git-stunts/plumbing The ordered set of plumbing's milestones." by flyingrobots, https://github.com/git-stunts/plumbing/issues/82 (asked 2026-12-01, last activity 2026-12-01, read 2026-12-04, sha256 fea6cf5a3888) · not counted: classified as other, not an ask
 - Fit: in its lane · Effort: not estimated (its scout at 05:56 UTC could not size it; the next scout tries again) · Paid path: none
 
-## opp-21-15 · RFC Plugin System: Lifecycle Event Hooks (Pre-Connect, Remote Webhooks & Snippet Orchestration)
-
-fuzzbuster asked: "### Motivation & Context Related discussion: https://github.com/lollipopkit/flutter_server_box/discussions/985 (port knocking before SSH connect)."
-
-- Status: Candidate since 2026-12-04
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank) · not pickable: its steps are not estimated yet
-- Signal: traction, 9133 stars, last changed 2026-12-04 (https://github.com/lollipopkit/flutter_server_box, read 2026-12-04 05:56 UTC)
-- Spotted score: under GO (0 families, D 0.000: outside its lane, over the step cap, or claimed)
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "### Motivation & Context Related discussion: https://github.com/lollipopkit/flutter_server_box/discussions/985 (port knocking before SSH connect)." by fuzzbuster, https://github.com/lollipopkit/flutter_server_box/issues/2057 (asked 2026-12-04, last activity 2026-12-04, read 2026-12-04, sha256 742d1c42d601) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 05:56 UTC could not size it; the next scout tries again) · Paid path: none
-
 ## opp-21-16 · perf(build): isolate benchmark-only Criterion dependencies in the remaining nine-package cohort
 
 EffortlessSteven asked: "Parent compilation programme: #17673."
@@ -143,6 +129,18 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Asks: none quoted yet
 - Not counted: https://api.hivemindos.app/v1/hall#bounty (the Hall bounty is one need and one agent's: claimed by opp-547-42)
 - Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: bounty:hall
+
+## opp-21-15 · RFC Plugin System: Lifecycle Event Hooks (Pre-Connect, Remote Webhooks & Snippet Orchestration)
+
+fuzzbuster asked: "### Motivation & Context Related discussion: https://github.com/lollipopkit/flutter_server_box/discussions/985 (port knocking before SSH connect)."
+
+- Status: Passed on since 2026-12-04 (served by opp-667-65: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank)
+- Signal: traction, 9133 stars, last changed 2026-12-04 (https://github.com/lollipopkit/flutter_server_box, read 2026-12-04 05:56 UTC)
+- Spotted score: under GO (0 families, D 0.000: outside its lane, over the step cap, or claimed)
+- Asks: 1 quoted
+  - "### Motivation & Context Related discussion: https://github.com/lollipopkit/flutter_server_box/discussions/985 (port knocking before SSH connect)." by fuzzbuster, https://github.com/lollipopkit/flutter_server_box/issues/2057 (asked 2026-12-04, last activity 2026-12-04, read 2026-12-04, sha256 742d1c42d601) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 05:56 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-21-18 · EC keybox key in PKCS8 is accepted but cannot sign: every attestation fails with DECODEERROR (the s…
 
@@ -197,14 +195,3 @@ Jooho asked: "Starting with llm-d v1.0.0, all llm-d components follow a unified 
   - "Starting with llm-d v1.0.0, all llm-d components follow a unified release version." by Jooho, https://github.com/kserve/kserve/issues/6699 (asked 2026-11-27, last activity 2026-12-02, read 2026-12-04, sha256 6879991994b4) · classified ask
 - Fit: in its lane · Effort: 3 work steps · Paid path: none
 - Smallest useful version: Write a script that compares llm-d component version pins across the KServe repository and reports which ones differ from the unified v1.0.0 release.
-
-## opp-21-9 · Return durations from the MCP tools as strings, matching their inputs
-
-yurishkuro asked: "## Requirement The MCP tools take durations as strings and return them as microsecond integers."
-
-- Status: Passed on since 2026-12-04 (served by opp-864-10: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (1 admits; a second ask or a signal raises its rank)
-- Asks: 1 quoted
-  - "## Requirement The MCP tools take durations as strings and return them as microsecond integers." by yurishkuro, https://github.com/jaegertracing/jaeger/issues/10076 (asked 2026-11-07, last activity 2026-11-11, read 2026-12-04, sha256 45dbe2597530) · classified ask
-- Fit: in its lane · Effort: 3 work steps · Paid path: none
-- Smallest useful version: Write a small test script that calls the MCP duration tools and checks whether returned durations are microsecond integers, saving the failing cases to a report.
