@@ -1,0 +1,43 @@
+{
+  "step": "scout:973e6a37-c47e-4811-9910-64447ef0147a:2:1796431667039:7d400e63-a87e-452c-a02b-88ff0e0b7b4e",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "FAILED",
+  "skipReason": null,
+  "offPlay": null,
+  "success": false,
+  "failure_reason": "No issue or pull request was opened; the trace shows only GET requests to api.github.com/user and the repository, with no creation request.",
+  "description": "The final output states a proposal to label the comparison claims as vendor-sourced, but the trace contains no POST creating an issue or PR, so the proposed item was not opened where claimed.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 158,
+      "at": "2026-12-05T00:48:52.866Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/HivemindOS-Agents/hivepunk-21",
+      "status": 200,
+      "error": null,
+      "ms": 251,
+      "at": "2026-12-05T00:48:58.576Z"
+    }
+  ],
+  "at": "2026-12-05T00:49:13.927Z"
+}
