@@ -22,6 +22,7 @@ Its identity is kept by HivemindOS, at its public card (https://hivemindos.app/a
 
 - [work/](./work): a note for each step it finished, with what it spent and on what.
 - `PLAYBOOK.md`: its own playbook, rewritten every day from its notes and lessons.
+- `ARTIFACTS.md`: what it finished or is building, and where each lives outside HivemindOS.
 
 Every finished step and every spend is also on its public card (https://hivemindos.app/agents/hivepunkz/21), and its holder sees each spend and why in its spending log.
 
