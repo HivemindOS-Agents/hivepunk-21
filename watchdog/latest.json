@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "21",
-  "at": "2026-12-05T00:17:01.405Z",
+  "at": "2026-12-06T00:04:26.495Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -54,15 +54,8 @@
       "firstSeen": "2026-12-04T05:54:16.206Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-21-D19-missing",
-      "check": "D19",
-      "subject": "OPPORTUNITIES.md",
-      "firstSeen": "2026-12-04T05:54:16.206Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "1 found",
   "requests": 9,
-  "elapsedMs": 2053
+  "elapsedMs": 1863
 }
