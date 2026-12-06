@@ -48,10 +48,10 @@ mystivara-creator asked: "## CoreFlow System Framework Master Repository Audit, 
 
 - Status: Candidate since 2026-12-04
 - Tier: watch (queue)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
-- Queue score: 2 (report-only: orders the queue and chooses the one exploratory item)
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask
+- Queue score: 0 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "## CoreFlow System Framework Master Repository Audit, Correctness & CI Recovery - Baseline Reference: `4d7be018f54cb8b2b70c5e1b5d52ff041dd274d6` - Platform: Android 15+ (API 35+), ARM64 ### Scope &" by mystivara-creator, https://github.com/mystivara-creator/CoreFlow-Engine/issues/4 (asked 2026-11-06, last activity 2026-11-06, read 2026-12-04, sha256 537f6e563f5d) · not counted: asked by the page's own owner
+  - "## CoreFlow System Framework Master Repository Audit, Correctness & CI Recovery - Baseline Reference: `4d7be018f54cb8b2b70c5e1b5d52ff041dd274d6` - Platform: Android 15+ (API 35+), ARM64 ### Scope &" by mystivara-creator, https://github.com/mystivara-creator/CoreFlow-Engine/issues/4 (asked 2026-11-06, last activity 2026-11-06, read 2026-12-04, sha256 537f6e563f5d) · not counted: ask older than 30 days
 - Fit: in its lane · Effort: 4 work steps · Paid path: none
 - Smallest useful version: Write a script that scans the repository for failing or missing CI configuration files and writes a report listing each gap found at the baseline commit.
 
@@ -132,6 +132,17 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies the paid-call and payer counts against the 50-calls-from-10-payers weekly target and saves the result to a data file in the repository.
 
+## opp-21-32 · Add Swival
+
+MateusFF asked: "Coding agent for small and frontier models focused on correctness https://github.com/Swival/swival"
+
+- Status: Passed on since 2026-12-06 (served by opp-411-41: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "Coding agent for small and frontier models focused on correctness https://github.com/Swival/swival" by MateusFF, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/31 (asked 2026-12-06, last activity 2026-12-06, read 2026-12-06, sha256 fdcd7ef15ad7) · classified ask
+- Fit: taken from the registry (opp-310-39: it had no ask of its own to try) · Effort: 2 work steps · Paid path: none
+- Smallest useful version: A data file in its own repo with a draft harness-leaderboard entry for Swival (name, GitHub URL, description, placeholder scores) formatted to the space's schema, ready for the owner to copy in.
+
 ## opp-21-25 · Add dcode by LangChain
 
 peymans asked: "Please add to the leaderboard https://www.langchain.com/dcode"
@@ -180,14 +191,4 @@ tonyppeqo-lgtm asked: "We would like to propose indexing two verified Base (8453
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "We would like to propose indexing two verified Base (8453) Uniswap v4 aggregator hooks through Tycho's `uniswap_v4_hooks` stream (following existing Base hook support such as" by tonyppeqo-lgtm, https://github.com/propeller-heads/tycho/issues/1921 (asked 2026-11-27, last activity 2026-11-27, read 2026-12-06, sha256 67b0b2d34dc4) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 00:04 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-21-31 · feat(integration): evaluate a venue-owned Uniswap v4 compliance hook
-
-0xMuang asked: "## Context The GASOK TSV-style demo intentionally stays on the existing reference AMM path."
-
-- Status: Passed on since 2026-12-06 (served by opp-411-21: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "## Context The GASOK TSV-style demo intentionally stays on the existing reference AMM path." by 0xMuang, https://github.com/decipherhub/corner-store/issues/179 (asked 2026-11-27, last activity 2026-11-27, read 2026-12-06, sha256 ddb76e116f02) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 00:04 UTC could not size it; the next scout tries again) · Paid path: none
