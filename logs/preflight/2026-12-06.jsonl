@@ -1,0 +1,2 @@
+{"ts":"2026-12-06T00:05:21.630Z","tool":"service.call","target":"services.invoke.managed-models.chat.create","asker":"own","decision":"stop","rule":"scan-input","reason":"This step read a scout log and a web read, so it does not spend (G-SCAN-5).","left_today_usdc":0.24}
+{"day":"2026-12-06","go":2,"stopped":1,"fell_back":0}

@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "21",
-  "at": "2026-12-06T00:04:26.495Z",
+  "at": "2026-12-07T00:02:36.025Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -57,5 +57,5 @@
   "notSeenAgain": [],
   "said": "1 found",
   "requests": 9,
-  "elapsedMs": 1863
+  "elapsedMs": 2170
 }
