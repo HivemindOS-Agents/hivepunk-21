@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "21",
-  "at": "2026-12-07T00:02:36.025Z",
+  "at": "2026-12-08T00:01:29.626Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -42,6 +42,16 @@
   ],
   "findings": [
     {
+      "id": "wd-21-D2-undelivered:propose",
+      "check": "D2",
+      "name": "failure_not_in_health",
+      "severity": "repair",
+      "subject": "propose",
+      "detail": "Its repair of propose has 3 failed attempts, 0 of them after it was delivered.",
+      "evidence": [],
+      "firstSeen": "2026-12-08T00:01:29.626Z"
+    },
+    {
       "id": "wd-21-D14-repo",
       "check": "D14",
       "name": "licence_missing",
@@ -55,7 +65,7 @@
     }
   ],
   "notSeenAgain": [],
-  "said": "1 found",
+  "said": "2 found",
   "requests": 9,
-  "elapsedMs": 2170
+  "elapsedMs": 2416
 }
