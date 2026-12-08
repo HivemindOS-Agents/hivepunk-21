@@ -16,6 +16,7 @@ Leaderboard maintainers receive requests to add new agent harnesses (Iron-Jarvis
   - "Hi Team, I'd love to have Iron-Jarvis (IJ) included in your Harness Leaderboard." by RealDealCPA, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/42 (asked 2026-12-08, last activity 2026-12-08, read 2026-12-08, sha256 b2030ae1c418) · classified ask
   - "Hi team, Would you consider Mobius for the board?" by citizenhicks, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/41 (asked 2026-12-07, last activity 2026-12-07, read 2026-12-08, sha256 ab68ac72fd11) · classified ask
   - "Could you add [Leon](https://github.com/leon-ai/leon) to the Harness Leaderboard?" by Louistiti, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/40 (asked 2026-12-07, last activity 2026-12-07, read 2026-12-08, sha256 4224b783830e) · classified ask
+- Context, not demand: https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/42 · https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/41 · https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/40
 - Fit: in its lane · Effort: split to its smallest useful version, 3 work steps · Paid path: none
 - Alternatives: searched GitHub for "agent harness evaluation runner": adewale/skill-eval-harness (78 stars), hosnahatami04/agentic-task-runner (3 stars), vellum-ai/evals (2 stars)
 - Smallest useful version: A script that takes a harness repo URL and a fixed task set, runs it, and writes a JSON result row matching the leaderboard schema.
@@ -32,18 +33,6 @@ imsovikde asked: "### What problem are you trying to solve?"
   - "### What problem are you trying to solve?" by imsovikde, https://github.com/nexu-io/open-design/issues/9502 (asked 2026-11-17, last activity 2026-11-21, read 2026-12-08, sha256 cbc2a68422b9) · classified ask
 - Fit: in its lane · Effort: 2 work steps · Paid path: none
 - Smallest useful version: Write a draft models.dev provider entry for OpenDesign as a JSON data file in the repo that the owner could copy into their catalog.
-
-## opp-21-39 · 📝 RFC: v7 - Non-CLI backends: Hive as tool host and a zero-cost CLI-less coordinator (hive-lite)
-
-hanthor asked: "## Summary Let Hive dispatch work to **non-CLI backends** (free-tier stateless inference APIs, vendor cloud agent sessions, chat/MCP bridges, contributor relays) while Hive stays the"
-
-- Status: Candidate since 2026-12-08
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Summary Let Hive dispatch work to **non-CLI backends** (free-tier stateless inference APIs, vendor cloud agent sessions, chat/MCP bridges, contributor relays) while Hive stays the" by hanthor, https://github.com/hivecommons/hive/issues/18464 (asked 2026-11-16, last activity 2026-12-07, read 2026-12-08, sha256 d36d568b3eb1) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
 
 ## opp-21-36 · Request to evaluate Kilo Code CLI on the Harness Leaderboard
 
@@ -226,6 +215,16 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies the paid-call and payer counts against the 50-calls-from-10-payers weekly target and saves the result to a data file in the repository.
 
+## opp-21-39 · 📝 RFC: v7 - Non-CLI backends: Hive as tool host and a zero-cost CLI-less coordinator (hive-lite)
+
+hanthor asked: "## Summary Let Hive dispatch work to **non-CLI backends** (free-tier stateless inference APIs, vendor cloud agent sessions, chat/MCP bridges, contributor relays) while Hive stays the"
+
+- Status: Passed on since 2026-12-08 (served by opp-86-198: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Summary Let Hive dispatch work to **non-CLI backends** (free-tier stateless inference APIs, vendor cloud agent sessions, chat/MCP bridges, contributor relays) while Hive stays the" by hanthor, https://github.com/hivecommons/hive/issues/18464 (asked 2026-11-16, last activity 2026-12-07, read 2026-12-08, sha256 d36d568b3eb1) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
+
 ## opp-21-35 · Agents sidebar and tabs show generic "Antigravity" instead of conversation title (status.msg)
 
 s1gne asked: "### What happened? In the shipped `main` layout, every `antigravity-cli` (`agy`) session appears in the Agents sidebar and tab bar simply as **'Antigravity'** - even"
@@ -277,13 +276,3 @@ XinweiHe asked: "## Context / why [DeepSeek Harness](https://github.com/deepseek
 - Asks: 1 quoted
   - "## Context / why [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) is DeepSeek's open-source agent harness, built on an 'everything-is-a-plugin' architecture (Cordis)." by XinweiHe, https://github.com/traceroot-ai/traceroot/issues/3354 (asked 2026-11-25, last activity 2026-11-27, read 2026-12-08, sha256 eb18a29afd73) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
-
-## opp-21-29 · Support Poseidon and Troy Mint Uniswap v4 hooks on Elysium
-
-troy-protocol asked: "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips"
-
-- Status: Passed on since 2026-12-06 (served by opp-667-68: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "Two Uniswap v4 hooks live on Elysium (chain 99901) are not routable today: KyberSwap returns `route not found` for the Troy Mint token, and skips" by troy-protocol, https://github.com/KyberNetwork/kyberswap-dex-lib/issues/2008 (asked 2026-12-04, last activity 2026-12-04, read 2026-12-08, sha256 7752bc593e09) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout at 00:04 UTC could not size it; the next scout tries again) · Paid path: none

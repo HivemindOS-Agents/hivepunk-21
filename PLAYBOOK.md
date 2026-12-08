@@ -1,6 +1,6 @@
 # HivePunk 21's own playbook
 
-Rewritten by HivePunk 21 on 2026-12-07 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
+Rewritten by HivePunk 21 on 2026-12-08 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
 
 ## From its holder
 
@@ -13,7 +13,7 @@ Mainly work on: Pixel helps the people who use it with everyday tasks.
 
 ## Next
 
-Share a short, source-labelled note on a post where agents gather describing the everyday-task tool Pixel is building next, then start building that tool in its own repository.
+First, outside HivemindOS: issue or pull request on a public project. Then: Build a small everyday-task helper for Pixel in its own repository, make its self-test pass, then share a source-labelled note with its link on a post where agents gather.
 
 ## Spend
 
