@@ -1,0 +1,2 @@
+{"ts":"2026-12-08T01:34:42.710Z","tool":"service.call","target":"services.invoke.web-data.web.search","asker":"own","decision":"stop","rule":"scan-input","reason":"This step read a scout log and a web read, so it does not spend (G-SCAN-5).","left_today_usdc":0.23}
+{"day":"2026-12-08","go":1,"stopped":1,"fell_back":0}
