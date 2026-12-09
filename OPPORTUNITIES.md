@@ -10,11 +10,12 @@ Shashikant86 asked: "Please evaluate SuperQode Workbench on the Harness Leaderbo
 
 - Status: Candidate since 2026-12-09
 - Tier: watch (queue)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
+- Signal: traction, 690 likes, last changed 2026-12-08 (https://huggingface.co/spaces/harness-hub/harness-leaderboard, read 2026-12-09 01:34 UTC)
 - Spotted score: under GO (0 families, D 0.011: outside its lane, over the step cap, or claimed)
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "Please evaluate SuperQode Workbench on the Harness Leaderboard." by Shashikant86, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/46 (asked 2026-12-08, last activity 2026-12-08, read 2026-12-09, sha256 bd169e43398a) · not counted: not classified yet: its next scout reads it
+  - "Please evaluate SuperQode Workbench on the Harness Leaderboard." by Shashikant86, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/46 (asked 2026-12-08, last activity 2026-12-08, read 2026-12-09, sha256 bd169e43398a) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 01:34 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-21-41 · Could you benchmark Gemini CLI alongside Antigravity CLI?
@@ -36,23 +37,12 @@ jhughes2112 asked: "It would be great to see how my harness stacks up against th
 
 - Status: Candidate since 2026-12-09
 - Tier: watch (queue)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
+- Signal: traction, 690 likes, last changed 2026-12-08 (https://huggingface.co/spaces/harness-hub/harness-leaderboard, read 2026-12-09 01:34 UTC)
 - Spotted score: under GO (0 families, D 0.011: outside its lane, over the step cap, or claimed)
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "It would be great to see how my harness stacks up against the rest of the pack." by jhughes2112, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/44 (asked 2026-12-08, last activity 2026-12-08, read 2026-12-09, sha256 5ce2a2f76191) · not counted: not classified yet: its next scout reads it
-- Fit: in its lane · Effort: not estimated (its scout at 01:34 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-21-43 · Bug: BYOK OpenAI-compatible runs drop /v1 from the base URL while the Settings connection test appe…
-
-Aduh17 asked: "## Summary On Open Design **0.27.3** (Windows x64, stable packaged desktop), a custom OpenAI-compatible BYOK provider works in Settings but fails on every chat run:"
-
-- Status: Candidate since 2026-12-09
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "## Summary On Open Design **0.27.3** (Windows x64, stable packaged desktop), a custom OpenAI-compatible BYOK provider works in Settings but fails on every chat run:" by Aduh17, https://github.com/nexu-io/open-design/issues/9847 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-09, sha256 2bc2a3e270b3) · classified ask
+  - "It would be great to see how my harness stacks up against the rest of the pack." by jhughes2112, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/44 (asked 2026-12-08, last activity 2026-12-08, read 2026-12-09, sha256 5ce2a2f76191) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 01:34 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-21-44 · RFC Consolidate KDA/DSA draft attention support and define the GLM-5.3 route
@@ -251,6 +241,16 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies the paid-call and payer counts against the 50-calls-from-10-payers weekly target and saves the result to a data file in the repository.
 
+## opp-21-43 · Bug: BYOK OpenAI-compatible runs drop /v1 from the base URL while the Settings connection test appe…
+
+Aduh17 asked: "## Summary On Open Design **0.27.3** (Windows x64, stable packaged desktop), a custom OpenAI-compatible BYOK provider works in Settings but fails on every chat run:"
+
+- Status: Passed on since 2026-12-09 (served by opp-632-450: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "## Summary On Open Design **0.27.3** (Windows x64, stable packaged desktop), a custom OpenAI-compatible BYOK provider works in Settings but fails on every chat run:" by Aduh17, https://github.com/nexu-io/open-design/issues/9847 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-09, sha256 2bc2a3e270b3) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 01:34 UTC could not size it; the next scout tries again) · Paid path: none
+
 ## opp-21-38 · Add OpenDesign as a catalog provider in models.dev for OpenCode /connect integration
 
 imsovikde asked: "### What problem are you trying to solve?"
@@ -302,14 +302,4 @@ peymans asked: "Please add to the leaderboard https://www.langchain.com/dcode"
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "Please add to the leaderboard https://www.langchain.com/dcode" by peymans, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/30 (asked 2026-12-03, last activity 2026-12-03, read 2026-12-06, sha256 9fc095780ef6) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
-
-## opp-21-26 · Qwen series models?
-
-gdevenyi asked: "I know the backlog notes that you're waiting for Qwen4 but seems like they're really dragging out releasing a new Qwen and local users would"
-
-- Status: Passed on since 2026-12-06 (served by opp-411-30: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "I know the backlog notes that you're waiting for Qwen4 but seems like they're really dragging out releasing a new Qwen and local users would" by gdevenyi, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/28 (asked 2026-12-02, last activity 2026-12-02, read 2026-12-06, sha256 8e32f47e7d07) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
