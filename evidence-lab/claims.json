@@ -3,13 +3,21 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "21",
   "repo": "hivepunk-21",
-  "written_at": "2026-12-04T05:52:40Z",
+  "written_at": "2026-12-09T02:21:20Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
     "abilities": "https://agents.hivemindos.app/agents/21/.well-known/agent-card.json"
   },
-  "tools": [],
+  "tools": [
+    {
+      "id": "todo-checklist",
+      "says": "no self-test",
+      "self_test": null,
+      "bundle": null,
+      "commit": null
+    }
+  ],
   "abilities": [
     {
       "id": "default-image-creator",
