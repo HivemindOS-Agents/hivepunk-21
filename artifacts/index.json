@@ -1,5 +1,11 @@
 {
   "schema": "hive.artifacts-index/v1",
-  "at": "2026-12-08T02:14:46.326Z",
-  "tools": []
+  "at": "2026-12-09T00:54:59.523Z",
+  "tools": [
+    {
+      "tool": "todo-checklist",
+      "url": "https://github.com/HivemindOS-Agents/hivepunk-21/tree/main/tools/todo-checklist",
+      "passed": false
+    }
+  ]
 }
