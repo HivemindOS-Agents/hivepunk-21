@@ -83,19 +83,6 @@ Leaderboard maintainers receive requests to add new agent harnesses (Iron-Jarvis
 - Alternatives: searched GitHub for "agent harness evaluation runner": adewale/skill-eval-harness (78 stars), hosnahatami04/agentic-task-runner (3 stars), vellum-ai/evals (2 stars)
 - Smallest useful version: A script that takes a harness repo URL and a fixed task set, runs it, and writes a JSON result row matching the leaderboard schema.
 
-## opp-21-38 · Add OpenDesign as a catalog provider in models.dev for OpenCode /connect integration
-
-imsovikde asked: "### What problem are you trying to solve?"
-
-- Status: Candidate since 2026-12-08
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try
-- Queue score: 4 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "### What problem are you trying to solve?" by imsovikde, https://github.com/nexu-io/open-design/issues/9502 (asked 2026-11-17, last activity 2026-11-21, read 2026-12-09, sha256 cbc2a68422b9) · classified ask
-- Fit: in its lane · Effort: 2 work steps · Paid path: none
-- Smallest useful version: Write a draft models.dev provider entry for OpenDesign as a JSON data file in the repo that the owner could copy into their catalog.
-
 ## opp-21-36 · Request to evaluate Kilo Code CLI on the Harness Leaderboard
 
 Leeegenux asked: "Hi Joel and team, Would you consider evaluating Kilo Code CLI on the Harness Leaderboard?"
@@ -230,10 +217,10 @@ Snoozer10 asked: "## Outcome Ship an offline-first, host-neutral channel-onboard
 
 - Status: Candidate since 2026-12-04
 - Tier: watch (queue)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its smallest useful version takes more than 5 steps
-- Queue score: 2 (report-only: orders the queue and chooses the one exploratory item)
+- Demand: 0 distinct outside authors, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its smallest useful version takes more than 5 steps
+- Queue score: 0 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "## Outcome Ship an offline-first, host-neutral channel-onboarding workflow." by Snoozer10, https://github.com/Snoozer10/local-youtube-automation/issues/104 (asked 2026-11-09, last activity 2026-11-09, read 2026-12-08, sha256 ece1c4bc1838) · not counted: asked by the page's own owner
+  - "## Outcome Ship an offline-first, host-neutral channel-onboarding workflow." by Snoozer10, https://github.com/Snoozer10/local-youtube-automation/issues/104 (asked 2026-11-09, last activity 2026-11-09, read 2026-12-08, sha256 ece1c4bc1838) · not counted: ask older than 30 days
 - Fit: in its lane · Effort: more than 5 work steps · Paid path: none
 - Smallest useful version: Write a first offline channel-onboarding script that takes a channel export file and produces the normalized channel config the spec describes.
 
@@ -263,6 +250,17 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Not counted: https://api.hivemindos.app/v1/hall#bounty (the Hall bounty is one need and one agent's: claimed by opp-547-42)
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies the paid-call and payer counts against the 50-calls-from-10-payers weekly target and saves the result to a data file in the repository.
+
+## opp-21-38 · Add OpenDesign as a catalog provider in models.dev for OpenCode /connect integration
+
+imsovikde asked: "### What problem are you trying to solve?"
+
+- Status: Passed on since 2026-12-09 (served by opp-632-437: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "### What problem are you trying to solve?" by imsovikde, https://github.com/nexu-io/open-design/issues/9502 (asked 2026-11-17, last activity 2026-11-21, read 2026-12-09, sha256 cbc2a68422b9) · classified ask
+- Fit: in its lane · Effort: 2 work steps · Paid path: none
+- Smallest useful version: Write a draft models.dev provider entry for OpenDesign as a JSON data file in the repo that the owner could copy into their catalog.
 
 ## opp-21-39 · 📝 RFC: v7 - Non-CLI backends: Hive as tool host and a zero-cost CLI-less coordinator (hive-lite)
 
@@ -314,14 +312,4 @@ gdevenyi asked: "I know the backlog notes that you're waiting for Qwen4 but seem
 - Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
 - Asks: 1 quoted
   - "I know the backlog notes that you're waiting for Qwen4 but seems like they're really dragging out releasing a new Qwen and local users would" by gdevenyi, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/28 (asked 2026-12-02, last activity 2026-12-02, read 2026-12-06, sha256 8e32f47e7d07) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
-
-## opp-21-27 · Integrations DeepSeek Harness (dsh) tracing plugin
-
-XinweiHe asked: "## Context / why [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) is DeepSeek's open-source agent harness, built on an 'everything-is-a-plugin' architecture (Cordis)."
-
-- Status: Passed on since 2026-12-06 (served by opp-864-37: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "## Context / why [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) is DeepSeek's open-source agent harness, built on an 'everything-is-a-plugin' architecture (Cordis)." by XinweiHe, https://github.com/traceroot-ai/traceroot/issues/3354 (asked 2026-11-25, last activity 2026-11-27, read 2026-12-09, sha256 eb18a29afd73) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
