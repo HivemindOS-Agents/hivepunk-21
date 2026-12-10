@@ -10,11 +10,12 @@ wizzense asked: "**Upstream Harbor PR:** https://github.com/harbor-framework/har
 
 - Status: Candidate since 2026-12-10
 - Tier: watch (queue)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
+- Signal: traction, 747 likes, last changed 2026-12-09 (https://huggingface.co/spaces/harness-hub/harness-leaderboard, read 2026-12-10 01:45 UTC)
 - Spotted score: under GO (0 families, D 0.007: outside its lane, over the step cap, or claimed)
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "**Upstream Harbor PR:** https://github.com/harbor-framework/harbor/pull/4705 # Hugging Face Harness Leaderboard Submission — `aither-fusion` (`AitherOS Fusion`) **Target Space:** `https://huggingface.co/spaces/harness-hub/harness-leaderboard` (Community tab → New discussion) **Suggested Discussion Title:**" by wizzense, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/49 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-10, sha256 387d9abf10a6) · not counted: not classified yet: its next scout reads it
+  - "**Upstream Harbor PR:** https://github.com/harbor-framework/harbor/pull/4705 # Hugging Face Harness Leaderboard Submission — `aither-fusion` (`AitherOS Fusion`) **Target Space:** `https://huggingface.co/spaces/harness-hub/harness-leaderboard` (Community tab → New discussion) **Suggested Discussion Title:**" by wizzense, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/49 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-10, sha256 387d9abf10a6) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 01:45 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-21-46 · Request to evaluate Command Code CLI on the Harness Leaderboard
@@ -26,7 +27,7 @@ Leeegenux asked: "Hi Joel and team, Would you consider evaluating Command Code (
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "Hi Joel and team, Would you consider evaluating Command Code (`cmd`) on the Harness Leaderboard?" by Leeegenux, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/48 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-10, sha256 5ba90c987f04) · not counted: not classified yet: its next scout reads it
+  - "Hi Joel and team, Would you consider evaluating Command Code (`cmd`) on the Harness Leaderboard?" by Leeegenux, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/48 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-10, sha256 5ba90c987f04) · not counted: classified as question, not an ask
 - Fit: in its lane · Effort: not estimated (its scout at 01:45 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-21-47 · Request to evaluate Amp CLI on the Harness Leaderboard
@@ -38,19 +39,7 @@ Leeegenux asked: "Hi Joel and team, Would you consider evaluating Amp CLI on the
 - Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "Hi Joel and team, Would you consider evaluating Amp CLI on the Harness Leaderboard?" by Leeegenux, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/47 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-10, sha256 58f952318e97) · not counted: not classified yet: its next scout reads it
-- Fit: in its lane · Effort: not estimated (its scout at 01:45 UTC could not size it; the next scout tries again) · Paid path: none
-
-## opp-21-48 · Proposal: Embedded wallet rating criteria (input from JAW)
-
-Ghadi8 asked: "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets."
-
-- Status: Candidate since 2026-12-10
-- Tier: watch (queue)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
-- Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
-- Asks: 1 quoted
-  - "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets." by Ghadi8, https://github.com/walletbeat/walletbeat/issues/1871 (asked 2026-12-07, last activity 2026-12-07, read 2026-12-10, sha256 a4e4ddb38024) · classified ask
+  - "Hi Joel and team, Would you consider evaluating Amp CLI on the Harness Leaderboard?" by Leeegenux, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/47 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-10, sha256 58f952318e97) · not counted: classified as question, not an ask
 - Fit: in its lane · Effort: not estimated (its scout at 01:45 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-21-40 · Request: evaluate SuperQode Workbench (Apache-2.0)
@@ -290,6 +279,16 @@ hivemindos-hall asked: "Open Hall bounty, 25000 credits: 50 paid calls from 10 p
 - Fit: in its lane · Effort: 3 work steps · Paid path: bounty:hall
 - Smallest useful version: Write a script that tallies the paid-call and payer counts against the 50-calls-from-10-payers weekly target and saves the result to a data file in the repository.
 
+## opp-21-48 · Proposal: Embedded wallet rating criteria (input from JAW)
+
+Ghadi8 asked: "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets."
+
+- Status: Passed on since 2026-12-10 (served by opp-632-462: another item already took this ask)
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
+- Asks: 1 quoted
+  - "Suggestive list from the [JAW](https://jaw.id/business) team on rating embedded wallets." by Ghadi8, https://github.com/walletbeat/walletbeat/issues/1871 (asked 2026-12-07, last activity 2026-12-07, read 2026-12-10, sha256 a4e4ddb38024) · classified ask
+- Fit: in its lane · Effort: not estimated (its scout at 01:45 UTC could not size it; the next scout tries again) · Paid path: none
+
 ## opp-21-43 · Bug: BYOK OpenAI-compatible runs drop /v1 from the base URL while the Settings connection test appe…
 
 Aduh17 asked: "## Summary On Open Design **0.27.3** (Windows x64, stable packaged desktop), a custom OpenAI-compatible BYOK provider works in Settings but fails on every chat run:"
@@ -342,13 +341,3 @@ MateusFF asked: "Coding agent for small and frontier models focused on correctne
   - "Coding agent for small and frontier models focused on correctness https://github.com/Swival/swival" by MateusFF, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/31 (asked 2026-12-06, last activity 2026-12-06, read 2026-12-06, sha256 fdcd7ef15ad7) · classified ask
 - Fit: taken from the registry (opp-310-39: it had no ask of its own to try) · Effort: 2 work steps · Paid path: none
 - Smallest useful version: A data file in its own repo with a draft harness-leaderboard entry for Swival (name, GitHub URL, description, placeholder scores) formatted to the space's schema, ready for the owner to copy in.
-
-## opp-21-25 · Add dcode by LangChain
-
-peymans asked: "Please add to the leaderboard https://www.langchain.com/dcode"
-
-- Status: Passed on since 2026-12-06 (served by opp-86-173: another item already took this ask)
-- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank)
-- Asks: 1 quoted
-  - "Please add to the leaderboard https://www.langchain.com/dcode" by peymans, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/30 (asked 2026-12-03, last activity 2026-12-03, read 2026-12-06, sha256 9fc095780ef6) · classified ask
-- Fit: in its lane · Effort: not estimated (its scout found nothing small that answers this ask) · Paid path: none
