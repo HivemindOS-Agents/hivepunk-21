@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "21",
-  "at": "2026-12-09T00:13:35.029Z",
+  "at": "2026-12-10T00:10:17.902Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -69,15 +69,15 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "A step in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"What is left for the owner: confirm the exact title from the file, check the two vendor pages, and decide whether to …",
+      "detail": "A step in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"What is left for the owner: review the files and decide whether to extend the helper or publish anything; no posting …",
       "evidence": [
-        "step 2026-12-08T00:02Z"
+        "step 2026-12-09T00:14Z"
       ],
       "firstSeen": "2026-12-09T00:13:35.029Z"
     }
   ],
   "notSeenAgain": [],
   "said": "3 found",
-  "requests": 9,
-  "elapsedMs": 2468
+  "requests": 10,
+  "elapsedMs": 3194
 }
