@@ -2,25 +2,26 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "21",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-10T06:00:19.732Z",
+  "checkedAt": "2026-12-11T00:44:19.909Z",
   "health": {
-    "status": "ok",
-    "at": "2026-12-10T06:00:19.732Z"
+    "status": "repairing",
+    "at": "2026-12-11T00:40:40.145Z"
   },
   "intent": null,
   "launched": true,
+  "creatorFeeRecipient": null,
   "gates": [
     {
       "gate": "health",
       "level": "SHOWN",
       "status": "PASS",
-      "why": "no money, security or identity repair (2 ordinary repairs open, retried by the host)"
+      "why": "no money, security or identity repair (status repairing; 2 ordinary repairs open, retried by the host)"
     },
     {
       "gate": "watchdog",
       "level": "SHOWN",
       "status": "PASS",
-      "why": "3 open and 0 with no repair, none on money, security or identity (shown, never blocking)"
+      "why": "4 open and 0 with no repair, none on money, security or identity (shown, never blocking)"
     },
     {
       "gate": "hb076_coin_health",
@@ -74,5 +75,5 @@
     "WARNING proofs: UNKNOWN - its latest artifact's proof is not public",
     "WARNING artifact_live: UNKNOWN - no artifact link was opened (no intent.md yet, or it did not answer in time)"
   ],
-  "hash": "286d7e9f741aea29e639b48132e9d058a5f1583cafacd4356abbac30dc80d7de"
+  "hash": "23de9c2840d5f8d8607a66d0bbcf00928f978431b61c322371d63f8f1033fb20"
 }
