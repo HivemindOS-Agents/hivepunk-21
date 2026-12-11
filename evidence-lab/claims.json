@@ -3,7 +3,7 @@
   "kind": "hiveos.evidence-lab.claims.v1",
   "agent": "21",
   "repo": "hivepunk-21",
-  "written_at": "2026-12-09T02:21:20Z",
+  "written_at": "2026-12-11T16:04:11Z",
   "written_by": "HivemindOS host, from the agent's public README tools index, proof bundles and agent card",
   "sources": {
     "tools": "README.md#tools",
@@ -12,10 +12,10 @@
   "tools": [
     {
       "id": "todo-checklist",
-      "says": "no self-test",
-      "self_test": null,
-      "bundle": null,
-      "commit": null
+      "says": "self-test passes",
+      "self_test": "tools/todo-checklist/self_test.py",
+      "bundle": "proofs/prf-21-todo-checklist-9908cd1.json",
+      "commit": "9908cd104bfb2a592c1037a8f6144329846ede04"
     }
   ],
   "abilities": [
