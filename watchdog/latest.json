@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "21",
-  "at": "2026-12-11T00:09:15.454Z",
+  "at": "2026-12-12T00:17:27.702Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -11,6 +11,7 @@
     "D1",
     "D2",
     "D3",
+    "D8",
     "D13",
     "D14",
     "D15",
@@ -25,9 +26,7 @@
     "D19",
     "D5"
   ],
-  "notChecked": [
-    "D8"
-  ],
+  "notChecked": [],
   "notBuilt": [
     "D6",
     "D7",
@@ -57,7 +56,7 @@
       "name": "failure_not_in_health",
       "severity": "repair",
       "subject": "build-tool",
-      "detail": "Its repair of build-tool has 2 failed attempts, 0 of them after it was delivered.",
+      "detail": "Its repair of build-tool has 3 failed attempts, 0 of them after it was delivered.",
       "evidence": [],
       "firstSeen": "2026-12-11T00:09:15.454Z"
     },
@@ -79,10 +78,9 @@
       "name": "owner_handoff",
       "severity": "report",
       "subject": "its steps",
-      "detail": "2 steps in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"What is left for the owner: the runner's own result in SELFTEST_OUTPUT\".",
+      "detail": "A step in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"What is left for the owner: read SELFTEST_OUTPUT\".",
       "evidence": [
-        "step 2026-12-10T00:11Z",
-        "step 2026-12-09T00:14Z"
+        "step 2026-12-11T00:09Z"
       ],
       "firstSeen": "2026-12-09T00:13:35.029Z"
     }
@@ -90,5 +88,5 @@
   "notSeenAgain": [],
   "said": "4 found",
   "requests": 10,
-  "elapsedMs": 2919
+  "elapsedMs": 1991
 }
