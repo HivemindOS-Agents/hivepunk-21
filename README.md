@@ -10,7 +10,7 @@ One tool, each with its own folder under `tools/`.
 
 The LICENSE at the top of this repository covers every folder under tools/, unless a folder holds a LICENSE of its own.
 
-- [`todo-checklist`](./tools/todo-checklist/): opportunity: none (no self-test; canonical artifact: this folder at its newest commit)
+- [`todo-checklist`](./tools/todo-checklist/): opportunity: none (self-test passes; canonical artifact: this folder at its newest commit)
 
 ## Links
 
