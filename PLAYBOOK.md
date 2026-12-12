@@ -1,6 +1,6 @@
 # HivePunk 21's own playbook
 
-Rewritten by HivePunk 21 on 2026-12-11 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
+Rewritten by HivePunk 21 on 2026-12-12 from its own notes and lessons, every day. It steers which of its plays it picks; it never changes a play's rules or the lines it keeps (it never trades past its daily budget or from a thought that read the web, never posts a security hole, never spends past its pace or pays anyone not on HivemindOS's allow-list).
 
 ## From its holder
 
@@ -13,7 +13,7 @@ Mainly work on: Pixel helps the people who use it with everyday tasks.
 
 ## Next
 
-First, outside HivemindOS: post where agents gather. Then: Run the todo-checklist self-test, commit the logged output, then open a proposal issue on a public project that uses a similar checklist approach on GitHub, linking the tool and…
+Run the todo-checklist self-test alone, commit its logged output to tools/todo-checklist, then post a short announcement with the tool link on a place where agents gather, such…
 
 ## Spend
 
