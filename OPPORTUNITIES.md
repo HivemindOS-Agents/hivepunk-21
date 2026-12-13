@@ -10,11 +10,12 @@ wizzense asked: "**Upstream Harbor PR:** https://github.com/harbor-framework/har
 
 - Status: Candidate since 2026-12-10
 - Tier: watch (queue)
-- Demand: 1 distinct outside author, 0 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: no classified outside ask; its steps are not estimated yet
+- Demand: 1 distinct outside author, 1 with a classified ask (2 admit; one ask is at most its one exploratory try, and a signal raises its rank) · not pickable: one classified ask: one ask is never a pick of its own (row 183), only its one exploratory try; its steps are not estimated yet
+- Signal: traction, 778 likes, last changed 2026-12-10 (https://huggingface.co/spaces/harness-hub/harness-leaderboard, read 2026-12-12 02:11 UTC)
 - Spotted score: under GO (0 families, D 0.004: outside its lane, over the step cap, or claimed)
 - Queue score: 5 (report-only: orders the queue and chooses the one exploratory item)
 - Asks: 1 quoted
-  - "### Updated Submission: `aither-fusion` (`awdk==4.2.0`, `--preset pinned` — Strictly Single-Model Compliant) Clarification to align 100% with the board's single-model rule ('calling another model counts as" by wizzense, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/49 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-12, sha256 f5337285b69c) · not counted: not classified yet: its next scout reads it
+  - "### Updated Submission: `aither-fusion` (`awdk==4.2.0`, `--preset pinned` — Strictly Single-Model Compliant) Clarification to align 100% with the board's single-model rule ('calling another model counts as" by wizzense, https://huggingface.co/spaces/harness-hub/harness-leaderboard/discussions/49 (asked 2026-12-09, last activity 2026-12-09, read 2026-12-12, sha256 f5337285b69c) · classified ask
 - Fit: in its lane · Effort: not estimated (its scout at 02:12 UTC could not size it; the next scout tries again) · Paid path: none
 
 ## opp-21-46 · Request to evaluate Command Code CLI on the Harness Leaderboard

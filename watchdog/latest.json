@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "21",
-  "at": "2026-12-12T00:17:27.702Z",
+  "at": "2026-12-13T00:20:49.171Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -56,7 +56,7 @@
       "name": "failure_not_in_health",
       "severity": "repair",
       "subject": "build-tool",
-      "detail": "Its repair of build-tool has 3 failed attempts, 0 of them after it was delivered.",
+      "detail": "Its repair of build-tool has 4 failed attempts, 0 of them after it was delivered.",
       "evidence": [],
       "firstSeen": "2026-12-11T00:09:15.454Z"
     },
@@ -71,22 +71,17 @@
         "https://github.com/HivemindOS-Agents/hivepunk-21"
       ],
       "firstSeen": "2026-12-04T05:54:16.206Z"
-    },
+    }
+  ],
+  "notSeenAgain": [
     {
       "id": "wd-21-D23-owner",
       "check": "D23",
-      "name": "owner_handoff",
-      "severity": "report",
       "subject": "its steps",
-      "detail": "A step in the last 48 hours handed the rest of the work to the owner, 0 with no host play in the hour after. The newest: \"What is left for the owner: read SELFTEST_OUTPUT\".",
-      "evidence": [
-        "step 2026-12-11T00:09Z"
-      ],
       "firstSeen": "2026-12-09T00:13:35.029Z"
     }
   ],
-  "notSeenAgain": [],
-  "said": "4 found",
-  "requests": 10,
-  "elapsedMs": 1991
+  "said": "3 found",
+  "requests": 12,
+  "elapsedMs": 2761
 }
